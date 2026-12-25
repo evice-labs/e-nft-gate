@@ -1,0 +1,4 @@
+PrivacyAuditBanner 1.0 PrivacyAuditBanner.qml
+ProofRequestCard 1.0 ProofRequestCard.qml
+OffChainVerifyCard 1.0 OffChainVerifyCard.qml
+OnChainGateCard 1.0 OnChainGateCard.qml
