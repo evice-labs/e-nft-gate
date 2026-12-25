@@ -8,7 +8,7 @@ Item {
     // Configuration inputs
     property string nftProgramId: "DCRRy1brERFcJyHeUXHi84MLrwBB2gxM53kuT9Wxmw6w"
     property string collectionId: ""
-    property string gateProgramId: ""
+    property string gateProgramId: "Public/2F6F336P6Df1WUosDZFnH9kWRmR9U1748zPgSoBFUXrN"
     property string gateAccountId: ""
     property string contextLabel: "evice-nft-gate:members-lounge:v1"
     property int validityBlocks: 1200
