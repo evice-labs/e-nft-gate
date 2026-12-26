@@ -5,11 +5,11 @@
         "logos-module-builder": "logos-module-builder"
       },
       "locked": {
-        "lastModified": 1798180439,
-        "narHash": "sha256-qVcPtx8yakRvRVFuMqnRAuQNFKWy9VIyY8gZF/l/9MY=",
+        "lastModified": 1798268337,
+        "narHash": "sha256-Odqlup3CHJvDTmEx6qeofz6LXg3dkmsChDrlXsliaic=",
         "owner": "evice-labs",
         "repo": "e-wallet-core",
-        "rev": "8ae113bc4a3da1fcfd2455789c83c08c8d3fa9f4",
+        "rev": "5bcbfe342c760c7fa8d7b19ca2f3e7c8d0024af7",
         "type": "github"
       },
       "original": {
@@ -4374,11 +4374,11 @@
     "wallez-kit": {
       "flake": false,
       "locked": {
-        "lastModified": 1798191424,
-        "narHash": "sha256-4XdKalnYmSx2clnXvHRunpMZUh2ez78E0a1KuJtp4eg=",
+        "lastModified": 1798212014,
+        "narHash": "sha256-0ORfywiyArOEL7GaSmZBuF1jOV4yJGn8AzyAQ2QxJCg=",
         "owner": "evice-labs",
         "repo": "e-wallet-kit",
-        "rev": "c249e44063cd07a4ace1494bb6dd2c17e181cde0",
+        "rev": "f746d8127f08f4520584bbea048d55c1a054f16d",
         "type": "github"
       },
       "original": {
