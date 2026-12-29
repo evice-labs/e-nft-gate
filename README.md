@@ -45,6 +45,8 @@ wallet.submitGateProof(gateAccountId, contextLabel, submissionId, proofJson, {
 }, function (res) { /* poll wallet.getRequestStatus(res.request_id) until submitted/confirmed */ });
 ```
 
+For the full integration guide (including `WallezKit v4.0.0`, live Testnet 0.4 `nft-gate-verifier` at `Public/2F6F336P6Df1WUosDZFnH9kWRmR9U1748zPgSoBFUXrN`, `lez-dispatcher`, and CLI usage), see [developer-integration-guide.md](https://github.com/evice-labs/e-wallet-sdk/blob/main/docs/nft/developer-integration-guide.md).
+
 For pure Rust off-chain verification examples, see `crates/nft-membership/prover/examples/offchain_verify.rs` in `evice-labs/e-wallet-sdk`:
 
 ```bash
